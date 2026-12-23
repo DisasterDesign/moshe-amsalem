@@ -30,7 +30,7 @@ export function OrganizationJsonLd({ areaNames }: { areaNames: string[] }) {
         // uses the abbreviation. Names only - no city or service keywords.
         alternateName: [siteConfig.name, "עורך דין משה אמסלם", "משרד עורכי דין משה אמסלם"],
         url: BASE,
-        image: `${BASE}/moshe-amsalem.jpeg`,
+        image: `${BASE}/moshe-portrait-2026-12.jpeg`,
         logo: `${BASE}/sinbol.svg`,
         telephone: siteConfig.phoneIntl,
         email: siteConfig.email,
@@ -80,7 +80,7 @@ export function OrganizationJsonLd({ areaNames }: { areaNames: string[] }) {
         alternateName: ["עו״ד משה אמסלם", "עורך דין משה אמסלם"],
         honorificPrefix: "עו״ד",
         jobTitle: "עורך דין",
-        image: `${BASE}/moshe-amsalem.jpeg`,
+        image: `${BASE}/moshe-portrait-2026-12.jpeg`,
         url: `${BASE}/about`,
         telephone: siteConfig.phoneIntl,
         email: siteConfig.email,

@@ -76,7 +76,7 @@ export default function AboutPage() {
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <Reveal className="overflow-hidden rounded-lg border border-line">
               <Image
-                src="/moshe-amsalem.jpeg"
+                src="/moshe-portrait-2026-12.jpeg"
                 alt="דיוקן של עורך דין משה אמסלם"
                 width={600}
                 height={750}

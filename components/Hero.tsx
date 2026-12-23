@@ -68,7 +68,7 @@ export default function Hero() {
           <div className="order-2 mx-auto w-full max-w-sm sm:max-w-md lg:max-w-none">
             <div className="relative aspect-[4/5] overflow-hidden rounded-lg bg-dark-secondary">
               <Image
-                src="/moshe-cutout.png"
+                src="/moshe-portrait-2026-12.jpeg"
                 alt="עורך דין משה אמסלם"
                 fill
                 className="object-cover object-top"
