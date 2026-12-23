@@ -15,6 +15,10 @@ const internalNotes = /לקבל ממשה|ממתין לנתון מהלקוח|ית
 const failures = [];
 let pages = 0;
 
+if (existsSync(join(root, "certificates"))) {
+  failures.push("Private certificate files must not be published.");
+}
+
 function checkDirectory(directory) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
     const file = join(directory, entry.name);
@@ -25,6 +29,7 @@ function checkDirectory(directory) {
     if (!/\.(html|txt|js|json)$/.test(entry.name)) continue;
     const html = readFileSync(file, "utf8").replace(/\\u([0-9a-f]{4})/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16)));
     if (internalNotes.test(html)) failures.push(`${file}: internal editorial note`);
+    if (html.includes("/certificates/")) failures.push(`${file}: private certificate link`);
     if (!entry.name.endsWith(".html")) continue;
     pages += 1;
     for (const match of html.matchAll(/\bhref="(\/[^"]*)"/g)) {

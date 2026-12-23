@@ -45,21 +45,6 @@ const credentials = [
   },
 ];
 
-const certificates = [
-  {
-    title: "תעודת חברות בלשכת עורכי הדין",
-    file: "/certificates/israel-bar-membership.pdf",
-    image: "/certificates/israel-bar-membership.webp",
-    alt: "תעודת קבלתו של משה אמסלם כחבר בלשכת עורכי הדין בישראל",
-  },
-  {
-    title: "הסמכה לעריכת ייפוי כוח מתמשך",
-    file: "/certificates/enduring-power-of-attorney.pdf",
-    image: "/certificates/enduring-power-of-attorney.webp",
-    alt: "תעודת ההסמכה של עורך דין משה אמסלם לעריכת ייפוי כוח מתמשך מטעם האפוטרופוס הכללי",
-  },
-];
-
 export default function AboutPage() {
   return (
     <>
@@ -132,36 +117,6 @@ export default function AboutPage() {
                   <p className="mt-1 text-sm text-ink-soft">{c.detail}</p>
                 </div>
               </Reveal>
-            ))}
-          </div>
-
-          <div className="mx-auto mt-10 grid max-w-3xl gap-6 sm:grid-cols-2">
-            {certificates.map((certificate) => (
-              <a
-                key={certificate.file}
-                href={certificate.file}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`${certificate.title} - פתיחת PDF בלשונית חדשה`}
-                className="group overflow-hidden rounded-lg border border-line bg-white transition-colors hover:border-primary/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
-              >
-                <div className="aspect-[210/297] bg-white p-3">
-                  <Image
-                    src={certificate.image}
-                    alt={certificate.alt}
-                    width={991}
-                    height={1400}
-                    sizes="(max-width: 639px) calc(100vw - 48px), 372px"
-                    className="h-full w-full object-contain"
-                  />
-                </div>
-                <div className="border-t border-line p-4 text-center">
-                  <h3 className="font-heading font-bold text-ink">{certificate.title}</h3>
-                  <p className="mt-1 text-sm text-primary group-hover:underline">
-                    לצפייה בתעודה המלאה (PDF)
-                  </p>
-                </div>
-              </a>
             ))}
           </div>
         </div>
